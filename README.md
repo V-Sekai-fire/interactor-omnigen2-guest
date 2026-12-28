@@ -11,7 +11,7 @@ It is to generate and score images inside the engine, with no Python host. Only 
 - `Omnigen2/MulMat.lean`: ggml's `mul_mat` on flat row-major arrays, the first op of the port, with a fixture worked out outside Lean and a control that moves one fixture value.
 - `Omnigen2/Guest.lean`: the guest's surface, strings in and strings out. `mul_mat` runs the op against its fixture, `mul_mat flip` runs the control, and any other request is refused by name.
 - `Omnigen2Witness.lean`: the same checks on the host, as `lake exe omnigen2_witness`.
-- `guest/`: the shim and the CMake file that link the Lean into a riscv64 ELF with `interactor-lean-guest` and `contract-guest-runtime`.
+- `guest/`: the shim and the CMake file that link the Lean into a riscv64 ELF with `interactor-lean-guest` and `contract-runtime-guest`.
 - `project/run.gd` and `tools/test.exs`: the gate in a double-precision Godot with the Sandbox module.
 
 ## The surface
