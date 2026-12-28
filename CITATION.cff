@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "interactor-omnigen2-guest"
+abstract: "OmniGen2 generation and EditScore scoring as a godot-sandbox guest, written in Lean 4."
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "K. S. Ernest (iFire)"
+license: Apache-2.0
+repository-code: "https://github.com/V-Sekai-fire/interactor-omnigen2-guest"
