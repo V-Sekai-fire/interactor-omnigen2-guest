@@ -10,10 +10,10 @@
 # SPDX-License-Identifier: MIT
 cmake_minimum_required(VERSION 3.20)
 project(omnigen2_guest C CXX)
-set(GUEST_RUNTIME_ROOT "" CACHE PATH "contract-guest-runtime checkout")
+set(GUEST_RUNTIME_ROOT "" CACHE PATH "contract-runtime-guest checkout")
 set(LEAN_GUEST_DIR "" CACHE PATH "interactor-lean-guest checkout")
 if(NOT GUEST_RUNTIME_ROOT OR NOT LEAN_GUEST_DIR)
-  message(FATAL_ERROR "pass -DGUEST_RUNTIME_ROOT=<contract-guest-runtime> and -DLEAN_GUEST_DIR=<interactor-lean-guest>")
+  message(FATAL_ERROR "pass -DGUEST_RUNTIME_ROOT=<contract-runtime-guest> and -DLEAN_GUEST_DIR=<interactor-lean-guest>")
 endif()
 # --strip-debug, never -s: the host resolves every guest function through .symtab.
 set(STRIPPED ON CACHE BOOL "" FORCE)
