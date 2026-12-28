@@ -2,6 +2,10 @@
 
 OmniGen2 generation and EditScore scoring as a godot-sandbox guest, written in Lean 4.
 
+## What it is for
+
+It is to generate and score images inside the engine, with no Python host. Only the first op is ported.
+
 ## What is here
 
 - `Omnigen2/MulMat.lean`: ggml's `mul_mat` on flat row-major arrays, the first op of the port, with a fixture worked out outside Lean and a control that moves one fixture value.
