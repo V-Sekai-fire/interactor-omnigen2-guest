@@ -21,6 +21,12 @@ It is to generate and score images inside the engine, with no Python host. Only 
 
 ## Build and run
 
+```sh
+tools/build.sh --out build
+```
+
+This writes the ELF with a list of the commits it was built against and the licences of what is linked into it. It finds `contract-runtime-guest` and `repository-riscv64-sysroot` through `GUEST_RUNTIME_ROOT` and `RISCV64_SYSROOT`, or under `WEFT_ROOT`, the goal manifest's workspace.
+
     lake build omnigen2_witness && lake exe omnigen2_witness
     cmake -S guest -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \
       -DCMAKE_TOOLCHAIN_FILE=<ws>/5-repository/riscv64-sysroot/toolchain.cmake \
