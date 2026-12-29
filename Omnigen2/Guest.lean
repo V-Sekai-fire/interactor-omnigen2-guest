@@ -1,5 +1,5 @@
 -- The surface of omnigen2.elf. Strings in, strings out, as the persona's guest does.
--- SPDX-License-Identifier: MIT
+-- SPDX-License-Identifier: Apache-2.0
 import Omnigen2.MulMat
 
 namespace Omnigen2

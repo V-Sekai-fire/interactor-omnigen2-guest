@@ -43,4 +43,4 @@ One op, `mul_mat`. The port plan for the rest is in `contract-editscore-mojo`: t
 
 ## Licence
 
-MIT; see `LICENSE`.
+Apache-2.0, as the authors' release of OmniGen2 is; see `LICENSE`.

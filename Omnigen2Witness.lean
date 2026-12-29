@@ -1,5 +1,5 @@
 -- The gate of the op on the host: the op matches its fixture and the control does not.
--- SPDX-License-Identifier: MIT
+-- SPDX-License-Identifier: Apache-2.0
 import Omnigen2.Guest
 
 def main : IO UInt32 := do

@@ -7,7 +7,7 @@
 #   cmake --build build --target omnigen2
 #   cp build/omnigen2 build/omnigen2.elf
 #
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 cmake_minimum_required(VERSION 3.20)
 project(omnigen2_guest C CXX)
 set(GUEST_RUNTIME_ROOT "" CACHE PATH "contract-runtime-guest checkout")
