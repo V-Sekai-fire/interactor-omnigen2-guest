@@ -1,5 +1,5 @@
 -- ggml's mul_mat on flat row-major arrays, the first op of the OmniGen2 and EditScore port.
--- SPDX-License-Identifier: MIT
+-- SPDX-License-Identifier: Apache-2.0
 
 namespace Omnigen2
 

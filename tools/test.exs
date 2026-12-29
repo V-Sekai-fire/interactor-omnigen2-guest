@@ -1,5 +1,5 @@
 # Copyright (c) 2026 K. S. Ernest (iFire) Lee
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 # Runs build/omnigen2.elf in a double-precision Godot with the Sandbox module and judges by its
 # RESULT lines. The verdict is the lines, not the exit code.
 #   GODOT=<engine binary> elixir tools/test.exs

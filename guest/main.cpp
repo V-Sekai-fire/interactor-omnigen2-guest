@@ -10,7 +10,7 @@
 // main() registers the surface and halts: a main that returns runs glibc's destructors and leaves
 // the machine unusable for later calls.
 //
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 
 #include <api.hpp>
 
